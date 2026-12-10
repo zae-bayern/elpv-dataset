@@ -1,0 +1,21 @@
+# SPDX-FileCopyrightText: 2026 Sergiu Deitsch <sergiu.deitsch@gmail.com>
+#
+# SPDX-License-Identifier: Apache-2.0
+
+name: REUSE
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  compliance:
+    name: Compliance
+    runs-on: ubuntu-26.04
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check REUSE compliance
+        uses: fsfe/reuse-action@v6

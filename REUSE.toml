@@ -1,0 +1,23 @@
+# SPDX-FileCopyrightText: 2026 Sergiu Deitsch <sergiu.deitsch@gmail.com>
+#
+# SPDX-License-Identifier: Apache-2.0
+
+version = 1
+
+# Software written by Sergiu Deitsch extracted the cell images from ZAE Bayern's
+# images of solar modules.
+[[annotations]]
+path = [
+  "src/elpv_dataset/data/images/*.png",
+  "src/elpv_dataset/data/labels.csv",
+]
+SPDX-FileCopyrightText = [
+  "2018 ZAE Bayern",
+  "2018 Sergiu Deitsch <sergiu.deitsch@gmail.com>",
+]
+SPDX-License-Identifier = "CC-BY-NC-SA-4.0"
+
+[[annotations]]
+path = "doc/images/overview.jpg"
+SPDX-FileCopyrightText = "2018 Sergiu Deitsch <sergiu.deitsch@gmail.com>"
+SPDX-License-Identifier = "CC-BY-NC-SA-4.0"

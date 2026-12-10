@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2024 Sergiu Deitsch <sergiu.deitsch@gmail.com>
+#
+# SPDX-License-Identifier: Apache-2.0
+
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
@@ -9,6 +13,7 @@ description = 'A dataset of functional and defective solar cells extracted from 
 readme = "README.md"
 requires-python = ">=3.11"
 license = "CC-BY-NC-SA-4.0 AND Apache-2.0"
+license-files = ["LICENSES/*.txt"]
 keywords = ['solar cells', 'solar energy', 'photovoltaic']
 authors = [
   { name = "Sergiu Deitsch", email = "sergiu.deitsch@gmail.com" },
