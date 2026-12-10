@@ -2,9 +2,10 @@
 #
 # SPDX-License-Identifier: Apache-2.0
 
-from PIL import Image
-import numpy as np
 import os
+
+import numpy as np
+from PIL import Image
 
 
 def load_dataset(fname=None):

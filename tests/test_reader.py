@@ -2,10 +2,12 @@
 #
 # SPDX-License-Identifier: Apache-2.0
 
-from elpv_dataset.utils import load_dataset
-import elpv_dataset
 import os
+
 import pytest
+
+import elpv_dataset
+from elpv_dataset.utils import load_dataset
 
 
 @pytest.mark.parametrize(

@@ -87,3 +87,6 @@ order_by_type = false
 addopts = [
     "--import-mode=importlib",
 ]
+
+[tool.ruff.format]
+quote-style = "single"

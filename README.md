@@ -38,6 +38,7 @@ and load the images and the corresponding annotations as follows:
 
 ```python
 from elpv_dataset.utils import load_dataset
+
 images, proba, types = load_dataset()
 ```
 
