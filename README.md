@@ -9,19 +9,19 @@ SPDX-License-Identifier: CC-BY-NC-SA-4.0
 [![PyPI - Version](https://img.shields.io/pypi/v/elpv-dataset.svg)](https://pypi.org/project/elpv-dataset)
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/elpv-dataset.svg)](https://pypi.org/project/elpv-dataset)
 
-This repository provides a dataset of solar cell images extracted from
-high-resolution electroluminescence images of photovoltaic modules.
+This repository provides a dataset of solar cell images for identifying cells
+with defects known to cause power loss now or in the future. The cells were
+extracted from high-resolution electroluminescence (EL) images of photovoltaic
+modules.
 
 ![An overview of images in the dataset. The darker the red is, the higher is the
-likelihood of a defect in the solar cell overlaid by the corresponding color.](./doc/images/overview.jpg)
+likelihood of a defect in the solar cell overlaid by the corresponding color.](https://raw.githubusercontent.com/zae-bayern/elpv-dataset/master/doc/images/overview.jpg)
 
 ## The Dataset
 
 The dataset contains 2,624 samples of 300x300 pixel 8-bit grayscale images of
 functional and defective solar cells with varying degrees of degradations
-extracted from 44 different solar modules. The defects in the annotated images
-are of either intrinsic or extrinsic type and are known to reduce the power
-efficiency of solar modules.
+extracted from 44 different solar modules.
 
 All images are normalized with respect to size and perspective.
 Additionally, any distortion induced by the camera lens used to capture the EL images was
@@ -32,6 +32,11 @@ eliminated prior to solar cell extraction.
 Every image is annotated with a defect probability (a floating point value
 between 0 and 1) and the type of the solar module (either mono- or
 polycrystalline) the solar cell image was originally extracted from.
+
+> [!NOTE]
+> The probability states how certain an expert was that the cell is defective, not
+> how severe the defect is. Visible defects that cause negligible
+> power loss, such as finger interruptions, are not considered.
 
 ## Usage
 
