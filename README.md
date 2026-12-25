@@ -1,5 +1,5 @@
 <!--
-SPDX-FileCopyrightText: 2018 Sergiu Deitsch <sergiu.deitsch@gmail.com>
+SPDX-FileCopyrightText: 2026 Sergiu Deitsch <sergiu.deitsch@gmail.com>
 
 SPDX-License-Identifier: CC-BY-NC-SA-4.0
 -->
