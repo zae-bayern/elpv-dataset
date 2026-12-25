@@ -31,7 +31,9 @@ eliminated prior to solar cell extraction.
 
 Every image is annotated with a defect probability (a floating point value
 between 0 and 1) and the type of the solar module (either mono- or
-polycrystalline) the solar cell image was originally extracted from.
+polycrystalline) the solar cell image was originally extracted from. The ID of
+the solar module, an integer between 1 and 44, tells which cells were extracted
+from the same module.
 
 ## Usage
 
@@ -47,6 +49,14 @@ from elpv_dataset.utils import load_dataset
 
 images, proba, types = load_dataset()
 ```
+
+To also obtain the ID of the solar module each cell was extracted from, use
+
+```python
+images, proba, types, module_ids = load_dataset(return_module_ids=True)
+```
+
+For instance, `images[module_ids == 7]` selects all cells of module 7.
 
 ## Citing
 
